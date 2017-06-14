@@ -6,7 +6,7 @@
 > This feature is under development.
 > Instructions may become deprecated at any time.
 
-> This is issue #33.
+> This is issue [#33](#33).
 
 **Story editor** is a feature that allows users to create, edit and play their own stories.
 
